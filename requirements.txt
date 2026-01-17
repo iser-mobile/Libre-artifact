@@ -1,0 +1,7 @@
+androguard==3.4.0a1
+faiss==1.7.3
+numpy==1.21.6
+Requests==2.32.3
+torch==1.9.1
+tqdm==4.66.2
+networkx==2.4
